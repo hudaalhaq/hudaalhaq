@@ -39,6 +39,10 @@ R&D Engineer at **PT Aldzama**, based in Gresik, Indonesia, with hands-on experi
   <img height="165" alt="Contribution streak" src="https://streak-stats.demolab.com?user=hudaalhaq&hide_border=true" />
 </p>
 
+<p align="center">
+<img src="https://github.com/hudaalhaq/hudaalhaq/blob/output/github-contribution-grid-snake-dark.svg">
+</p>
+
 ### Contact
 
 [![Website](https://img.shields.io/badge/Website-0B1426?style=flat&logo=googlechrome&logoColor=white)](https://zulfihuda.com)
