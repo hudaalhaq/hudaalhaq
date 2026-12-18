@@ -5,8 +5,15 @@
 R&D Engineer at **PT Aldzama**, based in Gresik, Indonesia, with hands-on experience in industrial furnace development, PLC programming, electrical design, remote-controlled demolition robots, production improvement, and smart manufacturing. Passionate about developing innovative engineering solutions, industrial automation, and technology-driven improvements to enhance efficiency, reliability, and productivity.
 
 ### Tech stack
+**Embedded & Firmware**
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white"/>
+</p>
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) 
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
 **Hardware Design & Tools**
 
