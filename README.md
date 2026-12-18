@@ -8,6 +8,13 @@ R&D Engineer at **PT Aldzama**, based in Gresik, Indonesia, with hands-on experi
 
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
+**Hardware Design & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/EasyEDA-1765F6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Eagle-0696D7?style=flat-square&logo=autodesk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SOLIDWORKS-DA291C?style=flat-square&logo=dassaultsystemes&logoColor=white"/>
+</p>
 ### Featured projects
 
 | Project | What it does | ★ |
